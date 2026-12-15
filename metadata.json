@@ -1,0 +1,6 @@
+{
+  "name": "GoCreate AI",
+  "description": "An AI creative agent studio powered by the official fal Agent SDK for natural-language image generation, conversational refinement, and interactive visual workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
